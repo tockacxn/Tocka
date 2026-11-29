@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
-<!-- ===== GOOGLE İÇİN (SEO) ===== -->
+
 <title>Tocka | Hacked by Tocka | Cyber Tocka | Sanal Tocka</title>
 <meta name="description" content="Tocka resmi sitesi. Hacked by Tocka, Cyber Tocka, Sanal Tocka. WhatsApp, TikTok ve Telegram hesaplarım burada.">
 <meta name="keywords" content="Tocka, Hacked by Tocka, Cyber Tocka, Sanal Tocka">
 <meta name="robots" content="index, follow">
 <meta name="author" content="Tocka">
-<!-- GitHub'a yükleyince KULLANICIADI ve REPOADI yazan yerleri kendi adresinle değiştir -->
+
 <link rel="canonical" href="https://KULLANICIADI.github.io/REPOADI/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Tocka | Hacked by Tocka">
@@ -37,7 +37,7 @@
     overflow: hidden;
   }
 
-  /* Arka plan videosu */
+  
   #bg { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
   .shade { position: fixed; inset: 0; z-index: 1; background: rgba(0, 0, 0, 0.55); }
 
@@ -98,13 +98,8 @@
 <video id="bg" src="" autoplay muted loop playsinline></video>
 <div class="shade"></div>
 
-<!-- ============================================================
-     2) SES
-     Aşağıdaki src="" içine ses (mp3) linkini yaz.
-     Örnek: src="ses.mp3"  veya  src="https://site.com/ses.mp3"
-     Boş bırakırsan videonun kendi sesi açılır.
-     ============================================================ -->
-<audio id="ses" src="" loop preload="auto"></audio>
+
+<audio id="ses" src="https://github.com/tockacxn/Tocka/raw/refs/heads/main/ssstik.io_1795986148313.mp3" loop preload="auto"></audio>
 
 <main>
   <h1 data-text="TOCKA">TOCKA</h1>
@@ -112,10 +107,7 @@
   <p class="hacked">Hacked by Tocka</p>
   <p class="hacked"><span id="typed"></span></p>
 
-  <!-- ============================================================
-       3) BUTONLAR
-       Her butonun href="" kısmına kendi linkini yaz.
-       ============================================================ -->
+  
   <nav class="links" aria-label="Sosyal medya">
     <!-- WhatsApp: https://wa.me/905551234567 şeklinde (ülke koduyla, + olmadan) -->
     <a class="btn" href="" target="_blank" rel="noopener">WhatsApp</a>
@@ -134,7 +126,7 @@
   var events = ["pointerdown", "touchstart", "click", "keydown"];
   var started = false;
 
-  // Ses linki boşsa videonun kendi sesi kullanılır
+  
   var useVideoSound = !audio.getAttribute("src");
 
   function startSound() {
@@ -151,19 +143,19 @@
         started = true;
         events.forEach(function (e) { document.removeEventListener(e, startSound); });
       }).catch(function () {
-        // Tarayıcı izin vermedi: video sessiz devam etsin, dokununca tekrar denenecek
+        
         video.muted = true;
         video.play();
       });
     }
   }
 
-  // 1) Sayfa açılır açılmaz dene (bazı tarayıcılar izin verir)
+  
   startSound();
-  // 2) İzin vermezse, ekranda herhangi bir yere dokununca başlat
+  
   events.forEach(function (e) { document.addEventListener(e, startSound); });
 
-  // Yazı yazma efekti
+  
   var text = "Sistem hazır. Hoş geldin.";
   var i = 0;
   var typed = document.getElementById("typed");
