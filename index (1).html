@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- ===== GOOGLE İÇİN (SEO) ===== -->
+<title>Tocka | Hacked by Tocka | Cyber Tocka | Sanal Tocka</title>
+<meta name="description" content="Tocka resmi sitesi. Hacked by Tocka, Cyber Tocka, Sanal Tocka. WhatsApp, TikTok ve Telegram hesaplarım burada.">
+<meta name="keywords" content="Tocka, Hacked by Tocka, Cyber Tocka, Sanal Tocka">
+<meta name="robots" content="index, follow">
+<meta name="author" content="Tocka">
+<!-- GitHub'a yükleyince KULLANICIADI ve REPOADI yazan yerleri kendi adresinle değiştir -->
+<link rel="canonical" href="https://KULLANICIADI.github.io/REPOADI/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tocka | Hacked by Tocka">
+<meta property="og:description" content="Cyber Tocka ve Sanal Tocka resmi sitesi.">
+<meta property="og:url" content="https://KULLANICIADI.github.io/REPOADI/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Tocka",
+  "alternateName": ["Hacked by Tocka", "Cyber Tocka", "Sanal Tocka"],
+  "url": "https://KULLANICIADI.github.io/REPOADI/"
+}
+</script>
+
+<style>
+  :root { --green: #00ff66; --green-dim: #00a843; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body {
+    background: #000;
+    color: var(--green);
+    font-family: ui-monospace, "Cascadia Code", Menlo, Consolas, "Courier New", monospace;
+    overflow: hidden;
+  }
+
+  /* Arka plan videosu */
+  #bg { position: fixed; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+  .shade { position: fixed; inset: 0; z-index: 1; background: rgba(0, 0, 0, 0.55); }
+
+  main {
+    position: relative; z-index: 2;
+    min-height: 100%;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    text-align: center;
+    padding: 24px; gap: 14px;
+  }
+
+  h1 {
+    position: relative; margin: 0;
+    font-size: clamp(3.5rem, 18vw, 9rem);
+    letter-spacing: 0.06em;
+    text-shadow: 0 0 18px rgba(0, 255, 102, 0.6);
+  }
+  h1::before, h1::after { content: attr(data-text); position: absolute; inset: 0; overflow: hidden; }
+  h1::before { color: #ff2d55; left: 3px; clip-path: inset(0 0 60% 0); animation: glitch 3.2s infinite steps(1); }
+  h1::after  { color: #19d3ff; left: -3px; clip-path: inset(55% 0 0 0); animation: glitch 2.6s infinite steps(1) reverse; }
+  @keyframes glitch {
+    0%, 88%, 100% { transform: translate(0); opacity: 0; }
+    90% { transform: translate(-4px, 2px); opacity: 0.9; }
+    94% { transform: translate(5px, -2px); opacity: 0.9; }
+    97% { transform: translate(-2px, 1px); opacity: 0.9; }
+  }
+
+  .names  { margin: 0; font-size: clamp(1rem, 4vw, 1.4rem); color: #b8ffd2; }
+  .hacked { margin: 0; font-size: clamp(0.9rem, 3.5vw, 1.1rem); color: var(--green-dim); }
+  #typed::after { content: "_"; animation: blink 1s infinite steps(1); }
+  @keyframes blink { 50% { opacity: 0; } }
+
+  .links { display: flex; flex-direction: column; gap: 12px; width: min(320px, 100%); margin-top: 18px; }
+  .btn {
+    display: block; padding: 14px 18px;
+    border: 2px solid var(--green); color: var(--green);
+    background: rgba(0, 0, 0, 0.6);
+    text-decoration: none; font: inherit; font-size: 1.05rem; font-weight: 700;
+    transition: background 0.15s, color 0.15s;
+  }
+  .btn:hover { background: var(--green); color: #000; }
+  .btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+
+  @media (prefers-reduced-motion: reduce) {
+    h1::before, h1::after { display: none; }
+    #typed::after { animation: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     1) ARKA PLAN VİDEOSU
+     Aşağıdaki src="" içine video linkini yaz.
+     Örnek: src="video.mp4"  veya  src="https://site.com/video.mp4"
+     ============================================================ -->
+<video id="bg" src="" autoplay muted loop playsinline></video>
+<div class="shade"></div>
+
+<!-- ============================================================
+     2) SES
+     Aşağıdaki src="" içine ses (mp3) linkini yaz.
+     Örnek: src="ses.mp3"  veya  src="https://site.com/ses.mp3"
+     Boş bırakırsan videonun kendi sesi açılır.
+     ============================================================ -->
+<audio id="ses" src="" loop preload="auto"></audio>
+
+<main>
+  <h1 data-text="TOCKA">TOCKA</h1>
+  <p class="names">Cyber Tocka · Sanal Tocka</p>
+  <p class="hacked">Hacked by Tocka</p>
+  <p class="hacked"><span id="typed"></span></p>
+
+  <!-- ============================================================
+       3) BUTONLAR
+       Her butonun href="" kısmına kendi linkini yaz.
+       ============================================================ -->
+  <nav class="links" aria-label="Sosyal medya">
+    <!-- WhatsApp: https://wa.me/905551234567 şeklinde (ülke koduyla, + olmadan) -->
+    <a class="btn" href="" target="_blank" rel="noopener">WhatsApp</a>
+
+    <!-- TikTok: https://www.tiktok.com/@kullaniciadi -->
+    <a class="btn" href="" target="_blank" rel="noopener">TikTok</a>
+
+    <!-- Telegram: https://t.me/kullaniciadi -->
+    <a class="btn" href="" target="_blank" rel="noopener">Telegram</a>
+  </nav>
+</main>
+
+<script>
+  var video = document.getElementById("bg");
+  var audio = document.getElementById("ses");
+  var events = ["pointerdown", "touchstart", "click", "keydown"];
+  var started = false;
+
+  // Ses linki boşsa videonun kendi sesi kullanılır
+  var useVideoSound = !audio.getAttribute("src");
+
+  function startSound() {
+    if (started) return;
+    var p;
+    if (useVideoSound) {
+      video.muted = false;
+      p = video.play();
+    } else {
+      p = audio.play();
+    }
+    if (p && p.then) {
+      p.then(function () {
+        started = true;
+        events.forEach(function (e) { document.removeEventListener(e, startSound); });
+      }).catch(function () {
+        // Tarayıcı izin vermedi: video sessiz devam etsin, dokununca tekrar denenecek
+        video.muted = true;
+        video.play();
+      });
+    }
+  }
+
+  // 1) Sayfa açılır açılmaz dene (bazı tarayıcılar izin verir)
+  startSound();
+  // 2) İzin vermezse, ekranda herhangi bir yere dokununca başlat
+  events.forEach(function (e) { document.addEventListener(e, startSound); });
+
+  // Yazı yazma efekti
+  var text = "Sistem hazır. Hoş geldin.";
+  var i = 0;
+  var typed = document.getElementById("typed");
+  (function type() {
+    typed.textContent = text.slice(0, i++);
+    if (i <= text.length) setTimeout(type, 70);
+  })();
+</script>
+</body>
+</html>
